@@ -1,0 +1,7 @@
+# Local downloads and Python caches
+/downloads/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
